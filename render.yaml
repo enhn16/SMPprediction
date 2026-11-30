@@ -3,6 +3,29 @@
 # 웹은 이미 빌드된 smp_forecast_app/web 폴더(index.html + data/*.js)라 빌드 단계가 없다.
 services:
   - type: web
+    name: agentic-smp-flow1-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && pip install -r agentic_smp/requirements-cloud.txt
+    startCommand: uvicorn agentic_smp.src.api:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: FLOW1_API_TOKEN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SMP_FORECAST_FEED_URL
+        value: https://smp-forecast-1.onrender.com/data/forecast_data.js
+    buildFilter:
+      paths:
+        - agentic_smp/src/**
+        - agentic_smp/requirements-cloud.txt
+        - requirements.txt
+        - render.yaml
+  - type: web
     name: smp-forecast
     runtime: static
     buildCommand: echo "빌드 없음 - 이미 빌드된 웹 폴더를 그대로 배포"
