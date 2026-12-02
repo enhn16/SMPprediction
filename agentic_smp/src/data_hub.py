@@ -13,6 +13,7 @@ from common.config import PROCESSED_DIR, RAW_DIR, ROOT
 AGENTIC_DATA_DIR = PROCESSED_DIR / "agentic_smp"
 REPORTS_DIR = AGENTIC_DATA_DIR / "reports"
 DYNAMIC_FEATURE_DB = AGENTIC_DATA_DIR / "dynamic_features.parquet"
+DYNAMIC_FEATURE_CSV = AGENTIC_DATA_DIR / "dynamic_features.csv"
 ERROR_LOG_CSV = AGENTIC_DATA_DIR / "error_diagnosis_log.csv"
 
 K3_BACKTEST_CSV = PROCESSED_DIR / "smp_forecast_app" / "wz3" / "WZ3_K3_backtest_hourly.csv"
@@ -81,20 +82,35 @@ def load_solar_curtailment_raw() -> pd.DataFrame:
 
 
 def load_dynamic_feature_db() -> pd.DataFrame:
-    """Flow 1이 축적한 동적 피처 DB(parquet)를 불러온다."""
-    if not DYNAMIC_FEATURE_DB.exists():
-        return pd.DataFrame(
-            columns=[
-                "date",
-                "region",
-                "nuclear_outage_units",
-                "merit_order_lng_coal_gap",
-                "curtailment_hours",
-                "event_risk_score",
-                "diagnosis_tag",
-            ]
-        )
-    return pd.read_parquet(DYNAMIC_FEATURE_DB)
+    """Flow 1이 축적한 동적 피처 DB(CSV 우선, Parquet 폴백)를 불러온다."""
+    cols = [
+        "date",
+        "region",
+        "nuclear_outage_units",
+        "merit_order_lng_coal_gap",
+        "curtailment_hours",
+        "event_risk_score",
+        "diagnosis_tag",
+    ]
+    if DYNAMIC_FEATURE_CSV.exists():
+        return pd.read_csv(DYNAMIC_FEATURE_CSV, encoding="utf-8-sig")
+    if DYNAMIC_FEATURE_DB.exists():
+        try:
+            return pd.read_parquet(DYNAMIC_FEATURE_DB)
+        except ImportError:
+            pass
+    return pd.DataFrame(columns=cols)
+
+
+def save_dynamic_feature_db(df: pd.DataFrame) -> Path:
+    """동적 피처 DB를 CSV로 저장하고, parquet 엔진이 있으면 Parquet도 함께 갱신한다."""
+    ensure_dirs()
+    df.to_csv(DYNAMIC_FEATURE_CSV, index=False, encoding="utf-8-sig")
+    try:
+        df.to_parquet(DYNAMIC_FEATURE_DB, index=False)
+    except ImportError:
+        pass
+    return DYNAMIC_FEATURE_CSV
 
 
 def ensure_dirs() -> None:

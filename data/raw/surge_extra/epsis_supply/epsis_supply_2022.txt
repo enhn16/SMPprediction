@@ -1,0 +1,1362 @@
+
+
+
+
+
+
+
+
+
+
+            var c1,c2,c3,c4,c5,c6,c8,c9;
+            var count = $("#selCount option:selected").val();
+            var point = "";
+            if(count == 0) point = "";
+            else if(count == 1) point = ".0";
+            else if(count == 2) point = ".00";
+            else if(count == 3) point = ".000";
+            gridData = [];
+
+            
+                c1 = textFormmat("138018.0",count);
+                c3 = textFormmat("102234.0",count);
+                c4 = textFormmat("68466.0",count);
+                c5 = textFormmat("33768.0",count);
+                c6 = textFormmat("49.3",count);
+                c7 = textFormmat("2022/12/31(01:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"31",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("138018.0",count);
+                c3 = textFormmat("104511.0",count);
+                c4 = textFormmat("83307.0",count);
+                c5 = textFormmat("21204.0",count);
+                c6 = textFormmat("25.5",count);
+                c7 = textFormmat("2022/12/30(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"30",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("138018.0",count);
+                c3 = textFormmat("103136.0",count);
+                c4 = textFormmat("86768.0",count);
+                c5 = textFormmat("16368.0",count);
+                c6 = textFormmat("18.9",count);
+                c7 = textFormmat("2022/12/29(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"29",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("138018.0",count);
+                c3 = textFormmat("103841.0",count);
+                c4 = textFormmat("88939.0",count);
+                c5 = textFormmat("14902.0",count);
+                c6 = textFormmat("16.8",count);
+                c7 = textFormmat("2022/12/28(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"28",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("105048.0",count);
+                c4 = textFormmat("89282.0",count);
+                c5 = textFormmat("15766.0",count);
+                c6 = textFormmat("17.7",count);
+                c7 = textFormmat("2022/12/27(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"27",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("103765.0",count);
+                c4 = textFormmat("89935.0",count);
+                c5 = textFormmat("13830.0",count);
+                c6 = textFormmat("15.4",count);
+                c7 = textFormmat("2022/12/26(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"26",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("103170.0",count);
+                c4 = textFormmat("71213.0",count);
+                c5 = textFormmat("31957.0",count);
+                c6 = textFormmat("44.9",count);
+                c7 = textFormmat("2022/12/25(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"25",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("101805.0",count);
+                c4 = textFormmat("75010.0",count);
+                c5 = textFormmat("26795.0",count);
+                c6 = textFormmat("35.7",count);
+                c7 = textFormmat("2022/12/24(11:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"24",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("105628.0",count);
+                c4 = textFormmat("94509.0",count);
+                c5 = textFormmat("11119.0",count);
+                c6 = textFormmat("11.8",count);
+                c7 = textFormmat("2022/12/23(11:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"23",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("104749.0",count);
+                c4 = textFormmat("92999.0",count);
+                c5 = textFormmat("11750.0",count);
+                c6 = textFormmat("12.6",count);
+                c7 = textFormmat("2022/12/22(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"22",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137938.0",count);
+                c3 = textFormmat("103274.0",count);
+                c4 = textFormmat("92698.0",count);
+                c5 = textFormmat("10576.0",count);
+                c6 = textFormmat("11.4",count);
+                c7 = textFormmat("2022/12/21(11:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"21",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("104369.0",count);
+                c4 = textFormmat("90571.0",count);
+                c5 = textFormmat("13798.0",count);
+                c6 = textFormmat("15.2",count);
+                c7 = textFormmat("2022/12/20(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"20",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("103828.0",count);
+                c4 = textFormmat("91710.0",count);
+                c5 = textFormmat("12118.0",count);
+                c6 = textFormmat("13.2",count);
+                c7 = textFormmat("2022/12/19(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"19",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("101564.0",count);
+                c4 = textFormmat("73852.0",count);
+                c5 = textFormmat("27712.0",count);
+                c6 = textFormmat("37.5",count);
+                c7 = textFormmat("2022/12/18(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"18",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("101175.0",count);
+                c4 = textFormmat("74303.0",count);
+                c5 = textFormmat("26872.0",count);
+                c6 = textFormmat("36.2",count);
+                c7 = textFormmat("2022/12/17(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"17",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("101510.0",count);
+                c4 = textFormmat("89583.0",count);
+                c5 = textFormmat("11927.0",count);
+                c6 = textFormmat("13.3",count);
+                c7 = textFormmat("2022/12/16(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"16",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("102168.0",count);
+                c4 = textFormmat("88874.0",count);
+                c5 = textFormmat("13294.0",count);
+                c6 = textFormmat("15",count);
+                c7 = textFormmat("2022/12/15(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"15",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137875.0",count);
+                c3 = textFormmat("100637.0",count);
+                c4 = textFormmat("90128.0",count);
+                c5 = textFormmat("10509.0",count);
+                c6 = textFormmat("11.7",count);
+                c7 = textFormmat("2022/12/14(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"14",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("98308.0",count);
+                c4 = textFormmat("85195.0",count);
+                c5 = textFormmat("13113.0",count);
+                c6 = textFormmat("15.4",count);
+                c7 = textFormmat("2022/12/13(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"13",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("97985.0",count);
+                c4 = textFormmat("83311.0",count);
+                c5 = textFormmat("14674.0",count);
+                c6 = textFormmat("17.6",count);
+                c7 = textFormmat("2022/12/12(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"12",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("96222.0",count);
+                c4 = textFormmat("65907.0",count);
+                c5 = textFormmat("30315.0",count);
+                c6 = textFormmat("46",count);
+                c7 = textFormmat("2022/12/11(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"11",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("93012.0",count);
+                c4 = textFormmat("67446.0",count);
+                c5 = textFormmat("25566.0",count);
+                c6 = textFormmat("37.9",count);
+                c7 = textFormmat("2022/12/10(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"10",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("97136.0",count);
+                c4 = textFormmat("82223.0",count);
+                c5 = textFormmat("14913.0",count);
+                c6 = textFormmat("18.1",count);
+                c7 = textFormmat("2022/12/09(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"09",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("97385.0",count);
+                c4 = textFormmat("81462.0",count);
+                c5 = textFormmat("15923.0",count);
+                c6 = textFormmat("19.5",count);
+                c7 = textFormmat("2022/12/08(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"08",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("137861.0",count);
+                c3 = textFormmat("96563.0",count);
+                c4 = textFormmat("82135.0",count);
+                c5 = textFormmat("14428.0",count);
+                c6 = textFormmat("17.6",count);
+                c7 = textFormmat("2022/12/07(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"07",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("97332.0",count);
+                c4 = textFormmat("84058.0",count);
+                c5 = textFormmat("13274.0",count);
+                c6 = textFormmat("15.8",count);
+                c7 = textFormmat("2022/12/06(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"06",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("96977.0",count);
+                c4 = textFormmat("83990.0",count);
+                c5 = textFormmat("12987.0",count);
+                c6 = textFormmat("15.5",count);
+                c7 = textFormmat("2022/12/05(10:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"05",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("94440.0",count);
+                c4 = textFormmat("67707.0",count);
+                c5 = textFormmat("26733.0",count);
+                c6 = textFormmat("39.5",count);
+                c7 = textFormmat("2022/12/04(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"04",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("92219.0",count);
+                c4 = textFormmat("67989.0",count);
+                c5 = textFormmat("24230.0",count);
+                c6 = textFormmat("35.6",count);
+                c7 = textFormmat("2022/12/03(01:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"03",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("94957.0",count);
+                c4 = textFormmat("80829.0",count);
+                c5 = textFormmat("14128.0",count);
+                c6 = textFormmat("17.5",count);
+                c7 = textFormmat("2022/12/02(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"02",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("96487.0",count);
+                c4 = textFormmat("83052.0",count);
+                c5 = textFormmat("13435.0",count);
+                c6 = textFormmat("16.2",count);
+                c7 = textFormmat("2022/12/01(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"12",
+                                "day":"01",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136268.0",count);
+                c3 = textFormmat("92682.0",count);
+                c4 = textFormmat("82117.0",count);
+                c5 = textFormmat("10565.0",count);
+                c6 = textFormmat("12.9",count);
+                c7 = textFormmat("2022/11/30(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"30",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("91100.0",count);
+                c4 = textFormmat("75720.0",count);
+                c5 = textFormmat("15380.0",count);
+                c6 = textFormmat("20.3",count);
+                c7 = textFormmat("2022/11/29(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"29",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("87897.0",count);
+                c4 = textFormmat("74855.0",count);
+                c5 = textFormmat("13042.0",count);
+                c6 = textFormmat("17.4",count);
+                c7 = textFormmat("2022/11/28(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"28",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("87912.0",count);
+                c4 = textFormmat("61147.0",count);
+                c5 = textFormmat("26765.0",count);
+                c6 = textFormmat("43.8",count);
+                c7 = textFormmat("2022/11/27(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"27",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("86934.0",count);
+                c4 = textFormmat("61907.0",count);
+                c5 = textFormmat("25027.0",count);
+                c6 = textFormmat("40.4",count);
+                c7 = textFormmat("2022/11/26(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"26",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("87034.0",count);
+                c4 = textFormmat("70886.0",count);
+                c5 = textFormmat("16148.0",count);
+                c6 = textFormmat("22.8",count);
+                c7 = textFormmat("2022/11/25(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"25",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("85945.0",count);
+                c4 = textFormmat("72420.0",count);
+                c5 = textFormmat("13525.0",count);
+                c6 = textFormmat("18.7",count);
+                c7 = textFormmat("2022/11/24(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"24",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136249.0",count);
+                c3 = textFormmat("85867.0",count);
+                c4 = textFormmat("71774.0",count);
+                c5 = textFormmat("14093.0",count);
+                c6 = textFormmat("19.6",count);
+                c7 = textFormmat("2022/11/23(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"23",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("86178.0",count);
+                c4 = textFormmat("74117.0",count);
+                c5 = textFormmat("12061.0",count);
+                c6 = textFormmat("16.3",count);
+                c7 = textFormmat("2022/11/22(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"22",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("86966.0",count);
+                c4 = textFormmat("71811.0",count);
+                c5 = textFormmat("15155.0",count);
+                c6 = textFormmat("21.1",count);
+                c7 = textFormmat("2022/11/21(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"21",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("85105.0",count);
+                c4 = textFormmat("60057.0",count);
+                c5 = textFormmat("25048.0",count);
+                c6 = textFormmat("41.7",count);
+                c7 = textFormmat("2022/11/20(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"20",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("83590.0",count);
+                c4 = textFormmat("60856.0",count);
+                c5 = textFormmat("22734.0",count);
+                c6 = textFormmat("37.4",count);
+                c7 = textFormmat("2022/11/19(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"19",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("84158.0",count);
+                c4 = textFormmat("70458.0",count);
+                c5 = textFormmat("13700.0",count);
+                c6 = textFormmat("19.4",count);
+                c7 = textFormmat("2022/11/18(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"18",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("85468.0",count);
+                c4 = textFormmat("71642.0",count);
+                c5 = textFormmat("13826.0",count);
+                c6 = textFormmat("19.3",count);
+                c7 = textFormmat("2022/11/17(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"17",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136207.0",count);
+                c3 = textFormmat("86564.0",count);
+                c4 = textFormmat("71687.0",count);
+                c5 = textFormmat("14877.0",count);
+                c6 = textFormmat("20.8",count);
+                c7 = textFormmat("2022/11/16(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"16",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("86049.0",count);
+                c4 = textFormmat("72431.0",count);
+                c5 = textFormmat("13618.0",count);
+                c6 = textFormmat("18.8",count);
+                c7 = textFormmat("2022/11/15(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"15",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("85353.0",count);
+                c4 = textFormmat("71165.0",count);
+                c5 = textFormmat("14188.0",count);
+                c6 = textFormmat("19.9",count);
+                c7 = textFormmat("2022/11/14(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"14",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("83142.0",count);
+                c4 = textFormmat("60054.0",count);
+                c5 = textFormmat("23088.0",count);
+                c6 = textFormmat("38.4",count);
+                c7 = textFormmat("2022/11/13(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"13",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("81862.0",count);
+                c4 = textFormmat("60675.0",count);
+                c5 = textFormmat("21187.0",count);
+                c6 = textFormmat("34.9",count);
+                c7 = textFormmat("2022/11/12(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"12",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("82359.0",count);
+                c4 = textFormmat("69415.0",count);
+                c5 = textFormmat("12944.0",count);
+                c6 = textFormmat("18.6",count);
+                c7 = textFormmat("2022/11/11(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"11",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("83233.0",count);
+                c4 = textFormmat("69764.0",count);
+                c5 = textFormmat("13469.0",count);
+                c6 = textFormmat("19.3",count);
+                c7 = textFormmat("2022/11/10(09:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"10",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136200.0",count);
+                c3 = textFormmat("83208.0",count);
+                c4 = textFormmat("69966.0",count);
+                c5 = textFormmat("13242.0",count);
+                c6 = textFormmat("18.9",count);
+                c7 = textFormmat("2022/11/09(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"09",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("84526.0",count);
+                c4 = textFormmat("69806.0",count);
+                c5 = textFormmat("14720.0",count);
+                c6 = textFormmat("21.1",count);
+                c7 = textFormmat("2022/11/08(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"08",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("85170.0",count);
+                c4 = textFormmat("71020.0",count);
+                c5 = textFormmat("14150.0",count);
+                c6 = textFormmat("19.9",count);
+                c7 = textFormmat("2022/11/07(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"07",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("83073.0",count);
+                c4 = textFormmat("59724.0",count);
+                c5 = textFormmat("23349.0",count);
+                c6 = textFormmat("39.1",count);
+                c7 = textFormmat("2022/11/06(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"06",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("84711.0",count);
+                c4 = textFormmat("61328.0",count);
+                c5 = textFormmat("23383.0",count);
+                c6 = textFormmat("38.1",count);
+                c7 = textFormmat("2022/11/05(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"05",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("84682.0",count);
+                c4 = textFormmat("70733.0",count);
+                c5 = textFormmat("13949.0",count);
+                c6 = textFormmat("19.7",count);
+                c7 = textFormmat("2022/11/04(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"04",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("84448.0",count);
+                c4 = textFormmat("71242.0",count);
+                c5 = textFormmat("13206.0",count);
+                c6 = textFormmat("18.5",count);
+                c7 = textFormmat("2022/11/03(17:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"03",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("84799.0",count);
+                c4 = textFormmat("69282.0",count);
+                c5 = textFormmat("15517.0",count);
+                c6 = textFormmat("22.4",count);
+                c7 = textFormmat("2022/11/02(18:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"02",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            
+                c1 = textFormmat("136031.0",count);
+                c3 = textFormmat("82712.0",count);
+                c4 = textFormmat("69729.0",count);
+                c5 = textFormmat("12983.0",count);
+                c6 = textFormmat("18.6",count);
+                c7 = textFormmat("2022/11/01(19:00)",count);
+                c8 = ("0" == 0) ? "-" : Math.round("0").toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",") + point;
+                c9 = ("" == "") ? "-" : textFormmat("",count);
+
+                gridData.push({"year":"2022",
+                                "month":"11",
+                                "day":"01",
+                                "c1":c1,
+                                "c3":c3,
+                                "c4":c4,
+                                "c8":c8,
+                                "c9":c9,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7
+                                });
+            

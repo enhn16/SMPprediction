@@ -1,0 +1,1383 @@
+
+
+
+
+
+
+
+
+
+
+            var c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15;
+            var count = $("#selCount option:selected").val();
+            gridData = [];
+
+            
+                c1 = textFormmat("6.368",count);
+                c2 = textFormmat("328455.927",count);
+                c3 = textFormmat("209214.252",count);
+                c4 = textFormmat("1477537.51",count);
+                c5 = textFormmat("1976708.988",count);
+                c6 = textFormmat("2566.794",count);
+                c7 = textFormmat("61854.066",count);
+                c8 = textFormmat("44311.5",count);
+                c9 = textFormmat("161972.124",count);
+                c10 = textFormmat("151718.183",count);
+                c11 = textFormmat("6.368",count);
+                c12 = textFormmat("137.572",count);
+                c13 = textFormmat("112.194",count);
+                c14 = textFormmat("381.051",count);
+                c15 = textFormmat("266.79",count);
+                
+
+                gridData.push({"Period":"2022/12",
+				                "year":"2022",
+				                "month":"12",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.37",count);
+                c2 = textFormmat("295558.65",count);
+                c3 = textFormmat("201385.222",count);
+                c4 = textFormmat("1452600.455",count);
+                c5 = textFormmat("1998426.807",count);
+                c6 = textFormmat("2567.882",count);
+                c7 = textFormmat("56400.131",count);
+                c8 = textFormmat("43587",count);
+                c9 = textFormmat("159000.565",count);
+                c10 = textFormmat("153802.183",count);
+                c11 = textFormmat("6.37",count);
+                c12 = textFormmat("125.277",count);
+                c13 = textFormmat("110.359",count);
+                c14 = textFormmat("373.958",count);
+                c15 = textFormmat("270.375",count);
+                
+
+                gridData.push({"Period":"2022/11",
+				                "year":"2022",
+				                "month":"11",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.367",count);
+                c2 = textFormmat("305296.466",count);
+                c3 = textFormmat("168023.211",count);
+                c4 = textFormmat("1520785.049",count);
+                c5 = textFormmat("1975472.425",count);
+                c6 = textFormmat("2566.785",count);
+                c7 = textFormmat("57603.469",count);
+                c8 = textFormmat("47613.5",count);
+                c9 = textFormmat("165930.149",count);
+                c10 = textFormmat("151874.832",count);
+                c11 = textFormmat("6.367",count);
+                c12 = textFormmat("127.965",count);
+                c13 = textFormmat("120.554",count);
+                c14 = textFormmat("390.623",count);
+                c15 = textFormmat("267.254",count);
+                
+
+                gridData.push({"Period":"2022/10",
+				                "year":"2022",
+				                "month":"10",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.347",count);
+                c2 = textFormmat("307536.388",count);
+                c3 = textFormmat("168171.238",count);
+                c4 = textFormmat("1526182.326",count);
+                c5 = textFormmat("1845367.274",count);
+                c6 = textFormmat("2558.447",count);
+                c7 = textFormmat("58218.514",count);
+                c8 = textFormmat("48918.5",count);
+                c9 = textFormmat("166114.255",count);
+                c10 = textFormmat("141699.087",count);
+                c11 = textFormmat("6.35",count);
+                c12 = textFormmat("129.39",count);
+                c13 = textFormmat("123.86",count);
+                c14 = textFormmat("390.49",count);
+                c15 = textFormmat("249.247",count);
+                
+
+                gridData.push({"Period":"2022/09",
+				                "year":"2022",
+				                "month":"09",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.348",count);
+                c2 = textFormmat("309946.771",count);
+                c3 = textFormmat("159307.397",count);
+                c4 = textFormmat("1688821.651",count);
+                c5 = textFormmat("1577135.898",count);
+                c6 = textFormmat("2559.045",count);
+                c7 = textFormmat("58803.507",count);
+                c8 = textFormmat("46464.5",count);
+                c9 = textFormmat("183240.286",count);
+                c10 = textFormmat("121313.68",count);
+                c11 = textFormmat("6.348",count);
+                c12 = textFormmat("130.541",count);
+                c13 = textFormmat("117.645",count);
+                c14 = textFormmat("428.339",count);
+                c15 = textFormmat("213.847",count);
+                
+
+                gridData.push({"Period":"2022/08",
+				                "year":"2022",
+				                "month":"08",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.353",count);
+                c2 = textFormmat("269392.277",count);
+                c3 = textFormmat("165093.583",count);
+                c4 = textFormmat("1530888.814",count);
+                c5 = textFormmat("1158488.042",count);
+                c6 = textFormmat("2560.834",count);
+                c7 = textFormmat("50898.659",count);
+                c8 = textFormmat("38383.5",count);
+                c9 = textFormmat("166598.638",count);
+                c10 = textFormmat("89278.974",count);
+                c11 = textFormmat("6.353",count);
+                c12 = textFormmat("113.221",count);
+                c13 = textFormmat("97.185",count);
+                c14 = textFormmat("389.626",count);
+                c15 = textFormmat("156.9",count);
+                
+
+                gridData.push({"Period":"2022/07",
+				                "year":"2022",
+				                "month":"07",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.354",count);
+                c2 = textFormmat("244471.725",count);
+                c3 = textFormmat("98871.888",count);
+                c4 = textFormmat("1499384.267",count);
+                c5 = textFormmat("1037494.994",count);
+                c6 = textFormmat("2561.215",count);
+                c7 = textFormmat("45803.891",count);
+                c8 = textFormmat("30131",count);
+                c9 = textFormmat("163332.54",count);
+                c10 = textFormmat("79989.596",count);
+                c11 = textFormmat("6.354",count);
+                c12 = textFormmat("101.858",count);
+                c13 = textFormmat("76.29",count);
+                c14 = textFormmat("382.371",count);
+                c15 = textFormmat("139.868",count);
+                
+
+                gridData.push({"Period":"2022/06",
+				                "year":"2022",
+				                "month":"06",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.362",count);
+                c2 = textFormmat("243068.033",count);
+                c3 = textFormmat("139762.612",count);
+                c4 = textFormmat("1326662.474",count);
+                c5 = textFormmat("1143351.745",count);
+                c6 = textFormmat("2564.424",count);
+                c7 = textFormmat("45535.298",count);
+                c8 = textFormmat("75340.5",count);
+                c9 = textFormmat("143913.471",count);
+                c10 = textFormmat("83337.853",count);
+                c11 = textFormmat("6.362",count);
+                c12 = textFormmat("101.382",count);
+                c13 = textFormmat("190.757",count);
+                c14 = textFormmat("336.503",count);
+                c15 = textFormmat("145.868",count);
+                
+
+                gridData.push({"Period":"2022/05",
+				                "year":"2022",
+				                "month":"05",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.359",count);
+                c2 = textFormmat("240393.471",count);
+                c3 = textFormmat("139762.612",count);
+                c4 = textFormmat("1238532.393",count);
+                c5 = textFormmat("1483673.233",count);
+                c6 = textFormmat("2563.271",count);
+                c7 = textFormmat("44267.46",count);
+                c8 = textFormmat("32548.5",count);
+                c9 = textFormmat("134566.379",count);
+                c10 = textFormmat("114224.002",count);
+                c11 = textFormmat("6.359",count);
+                c12 = textFormmat("98.375",count);
+                c13 = textFormmat("82.411",count);
+                c14 = textFormmat("316.265",count);
+                c15 = textFormmat("200.965",count);
+                
+
+                gridData.push({"Period":"2022/04",
+				                "year":"2022",
+				                "month":"04",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.363",count);
+                c2 = textFormmat("217448.998",count);
+                c3 = textFormmat("122161.361",count);
+                c4 = textFormmat("1208213.859",count);
+                c5 = textFormmat("1356559.264",count);
+                c6 = textFormmat("2564.815",count);
+                c7 = textFormmat("40727.268",count);
+                c8 = textFormmat("31204.5",count);
+                c9 = textFormmat("131384.652",count);
+                c10 = textFormmat("104505.855",count);
+                c11 = textFormmat("6.363",count);
+                c12 = textFormmat("90.678",count);
+                c13 = textFormmat("79.008",count);
+                c14 = textFormmat("309.27",count);
+                c15 = textFormmat("184.143",count);
+                
+
+                gridData.push({"Period":"2022/03",
+				                "year":"2022",
+				                "month":"03",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.363",count);
+                c2 = textFormmat("206669.66",count);
+                c3 = textFormmat("177305.97",count);
+                c4 = textFormmat("1172445.172",count);
+                c5 = textFormmat("1503431.7",count);
+                c6 = textFormmat("2564.583",count);
+                c7 = textFormmat("39107.08",count);
+                c8 = textFormmat("34434.5",count);
+                c9 = textFormmat("127758.576",count);
+                c10 = textFormmat("115453.935",count);
+                c11 = textFormmat("6.363",count);
+                c12 = textFormmat("87.042",count);
+                c13 = textFormmat("87.186",count);
+                c14 = textFormmat("301.093",count);
+                c15 = textFormmat("203.318",count);
+                
+
+                gridData.push({"Period":"2022/02",
+				                "year":"2022",
+				                "month":"02",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.363",count);
+                c2 = textFormmat("192560.198",count);
+                c3 = textFormmat("177305.97",count);
+                c4 = textFormmat("908119.866",count);
+                c5 = textFormmat("1166741.093",count);
+                c6 = textFormmat("2564.746",count);
+                c7 = textFormmat("35748.054",count);
+                c8 = textFormmat("33991",count);
+                c9 = textFormmat("95673.584",count);
+                c10 = textFormmat("89717.422",count);
+                c11 = textFormmat("6.363",count);
+                c12 = textFormmat("79.307",count);
+                c13 = textFormmat("86.063",count);
+                c14 = textFormmat("224.672",count);
+                c15 = textFormmat("158.074",count);
+                
+
+                gridData.push({"Period":"2022/01",
+				                "year":"2022",
+				                "month":"01",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.36",count);
+                c2 = textFormmat("180863.447",count);
+                c3 = textFormmat("101734.99",count);
+                c4 = textFormmat("870206.906",count);
+                c5 = textFormmat("1077240.951",count);
+                c6 = textFormmat("2563.755",count);
+                c7 = textFormmat("32852.808",count);
+                c8 = textFormmat("22345",count);
+                c9 = textFormmat("92563.839",count);
+                c10 = textFormmat("82799.586",count);
+                c11 = textFormmat("6.36",count);
+                c12 = textFormmat("73.121",count);
+                c13 = textFormmat("56.576",count);
+                c14 = textFormmat("217.037",count);
+                c15 = textFormmat("145.782",count);
+                
+
+                gridData.push({"Period":"2021/12",
+				                "year":"2021",
+				                "month":"12",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.333",count);
+                c2 = textFormmat("164731.262",count);
+                c3 = textFormmat("138072.143",count);
+                c4 = textFormmat("852642.69",count);
+                c5 = textFormmat("999360.987",count);
+                c6 = textFormmat("2552.267",count);
+                c7 = textFormmat("29879.005",count);
+                c8 = textFormmat("27861",count);
+                c9 = textFormmat("90337.701",count);
+                c10 = textFormmat("76855.943",count);
+                c11 = textFormmat("6.333",count);
+                c12 = textFormmat("66.519",count);
+                c13 = textFormmat("70.542",count);
+                c14 = textFormmat("211.781",count);
+                c15 = textFormmat("135.047",count);
+                
+
+                gridData.push({"Period":"2021/11",
+				                "year":"2021",
+				                "month":"11",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.317",count);
+                c2 = textFormmat("158420.539",count);
+                c3 = textFormmat("171405.502",count);
+                c4 = textFormmat("824188.726",count);
+                c5 = textFormmat("801755.775",count);
+                c6 = textFormmat("2546.116",count);
+                c7 = textFormmat("28426.441",count);
+                c8 = textFormmat("31385",count);
+                c9 = textFormmat("86856.359",count);
+                c10 = textFormmat("61682.492",count);
+                c11 = textFormmat("6.317",count);
+                c12 = textFormmat("63.395",count);
+                c13 = textFormmat("79.465",count);
+                c14 = textFormmat("203.648",count);
+                c15 = textFormmat("108.146",count);
+                
+
+                gridData.push({"Period":"2021/10",
+				                "year":"2021",
+				                "month":"10",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.324",count);
+                c2 = textFormmat("151745.007",count);
+                c3 = textFormmat("186898.837",count);
+                c4 = textFormmat("798729.954",count);
+                c5 = textFormmat("766751.702",count);
+                c6 = textFormmat("2548.925",count);
+                c7 = textFormmat("27179.347",count);
+                c8 = textFormmat("31649",count);
+                c9 = textFormmat("84201.248",count);
+                c10 = textFormmat("58944.85",count);
+                c11 = textFormmat("6.324",count);
+                c12 = textFormmat("60.602",count);
+                c13 = textFormmat("80.133",count);
+                c14 = textFormmat("197.384",count);
+                c15 = textFormmat("103.493",count);
+                
+
+                gridData.push({"Period":"2021/09",
+				                "year":"2021",
+				                "month":"09",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.142",count);
+                c2 = textFormmat("143255.458",count);
+                c3 = textFormmat("166156.849",count);
+                c4 = textFormmat("749970.246",count);
+                c5 = textFormmat("723645.165",count);
+                c6 = textFormmat("2475.469",count);
+                c7 = textFormmat("25897.41",count);
+                c8 = textFormmat("30124",count);
+                c9 = textFormmat("79353.97",count);
+                c10 = textFormmat("55166.24",count);
+                c11 = textFormmat("6.143",count);
+                c12 = textFormmat("57.834",count);
+                c13 = textFormmat("76.272",count);
+                c14 = textFormmat("185.265",count);
+                c15 = textFormmat("96.672",count);
+                
+
+                gridData.push({"Period":"2021/08",
+				                "year":"2021",
+				                "month":"08",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.151",count);
+                c2 = textFormmat("142061.996",count);
+                c3 = textFormmat("154874.097",count);
+                c4 = textFormmat("717336.387",count);
+                c5 = textFormmat("652608.448",count);
+                c6 = textFormmat("2478.854",count);
+                c7 = textFormmat("25712.815",count);
+                c8 = textFormmat("25435",count);
+                c9 = textFormmat("76384.503",count);
+                c10 = textFormmat("50202.23",count);
+                c11 = textFormmat("6.151",count);
+                c12 = textFormmat("57.67",count);
+                c13 = textFormmat("64.4",count);
+                c14 = textFormmat("178.415",count);
+                c15 = textFormmat("87.946",count);
+                
+
+                gridData.push({"Period":"2021/07",
+				                "year":"2021",
+				                "month":"07",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.156",count);
+                c2 = textFormmat("133351.441",count);
+                c3 = textFormmat("133393.385",count);
+                c4 = textFormmat("714998.43",count);
+                c5 = textFormmat("623499.598",count);
+                c6 = textFormmat("2480.806",count);
+                c7 = textFormmat("24290.408",count);
+                c8 = textFormmat("23534",count);
+                c9 = textFormmat("76298.896",count);
+                c10 = textFormmat("47954.141",count);
+                c11 = textFormmat("6.156",count);
+                c12 = textFormmat("54.475",count);
+                c13 = textFormmat("59.587",count);
+                c14 = textFormmat("178.3377",count);
+                c15 = textFormmat("84.039",count);
+                
+
+                gridData.push({"Period":"2021/06",
+				                "year":"2021",
+				                "month":"06",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.164",count);
+                c2 = textFormmat("130100.087",count);
+                c3 = textFormmat("101763.511",count);
+                c4 = textFormmat("715746.047",count);
+                c5 = textFormmat("591484.338",count);
+                c6 = textFormmat("2484.155",count);
+                c7 = textFormmat("23676.138",count);
+                c8 = textFormmat("20609",count);
+                c9 = textFormmat("76320.985",count);
+                c10 = textFormmat("45636.385",count);
+                c11 = textFormmat("6.164",count);
+                c12 = textFormmat("53.074",count);
+                c13 = textFormmat("52.181",count);
+                c14 = textFormmat("178.396",count);
+                c15 = textFormmat("79.91",count);
+                
+
+                gridData.push({"Period":"2021/05",
+				                "year":"2021",
+				                "month":"05",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.153",count);
+                c2 = textFormmat("119757.775",count);
+                c3 = textFormmat("193476.79",count);
+                c4 = textFormmat("684606.335",count);
+                c5 = textFormmat("564460.472",count);
+                c6 = textFormmat("2480.303",count);
+                c7 = textFormmat("21844.327",count);
+                c8 = textFormmat("23421",count);
+                c9 = textFormmat("72836.851",count);
+                c10 = textFormmat("43487.167",count);
+                c11 = textFormmat("6.153",count);
+                c12 = textFormmat("49.113",count);
+                c13 = textFormmat("59.301",count);
+                c14 = textFormmat("170.27",count);
+                c15 = textFormmat("76.129",count);
+                
+
+                gridData.push({"Period":"2021/04",
+				                "year":"2021",
+				                "month":"04",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.138",count);
+                c2 = textFormmat("119027.375",count);
+                c3 = textFormmat("201077.504",count);
+                c4 = textFormmat("630664.92",count);
+                c5 = textFormmat("613832.75",count);
+                c6 = textFormmat("2474.406",count);
+                c7 = textFormmat("21406.227",count);
+                c8 = textFormmat("24738",count);
+                c9 = textFormmat("67331.392",count);
+                c10 = textFormmat("47315.7",count);
+                c11 = textFormmat("6.138",count);
+                c12 = textFormmat("48.226",count);
+                c13 = textFormmat("62.635",count);
+                c14 = textFormmat("157.271",count);
+                c15 = textFormmat("82.837",count);
+                
+
+                gridData.push({"Period":"2021/03",
+				                "year":"2021",
+				                "month":"03",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.108",count);
+                c2 = textFormmat("111500.257",count);
+                c3 = textFormmat("200901.566",count);
+                c4 = textFormmat("600688.372",count);
+                c5 = textFormmat("460145.547",count);
+                c6 = textFormmat("2462.355",count);
+                c7 = textFormmat("20153.341",count);
+                c8 = textFormmat("26084",count);
+                c9 = textFormmat("63908.02",count);
+                c10 = textFormmat("43412.723",count);
+                c11 = textFormmat("6.108",count);
+                c12 = textFormmat("45.389",count);
+                c13 = textFormmat("66.043",count);
+                c14 = textFormmat("149.173",count);
+                c15 = textFormmat("75.996",count);
+                
+
+                gridData.push({"Period":"2021/02",
+				                "year":"2021",
+				                "month":"02",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.105",count);
+                c2 = textFormmat("109374.211",count);
+                c3 = textFormmat("202023.749",count);
+                c4 = textFormmat("395803.474",count);
+                c5 = textFormmat("452553.757",count);
+                c6 = textFormmat("2461.329",count);
+                c7 = textFormmat("19740.156",count);
+                c8 = textFormmat("26147",count);
+                c9 = textFormmat("59316.231",count);
+                c10 = textFormmat("40435.784",count);
+                c11 = textFormmat("6.105",count);
+                c12 = textFormmat("44.466",count);
+                c13 = textFormmat("66.203",count);
+                c14 = textFormmat("139.941",count);
+                c15 = textFormmat("70.456",count);
+                
+
+                gridData.push({"Period":"2021/01",
+				                "year":"2021",
+				                "month":"01",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.094",count);
+                c2 = textFormmat("111021.293",count);
+                c3 = textFormmat("0",count);
+                c4 = textFormmat("405866.669",count);
+                c5 = textFormmat("435057.359",count);
+                c6 = textFormmat("2456.757",count);
+                c7 = textFormmat("19803.421",count);
+                c8 = textFormmat("7556",count);
+                c9 = textFormmat("60676.309",count);
+                c10 = textFormmat("38049.643",count);
+                c11 = textFormmat("6.094",count);
+                c12 = textFormmat("44.656",count);
+                c13 = textFormmat("19.131",count);
+                c14 = textFormmat("139.686",count);
+                c15 = textFormmat("65.848",count);
+                
+
+                gridData.push({"Period":"2020/12",
+				                "year":"2020",
+				                "month":"12",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.092",count);
+                c2 = textFormmat("116137.293",count);
+                c3 = textFormmat("14023.98",count);
+                c4 = textFormmat("500686.754",count);
+                c5 = textFormmat("316564.949",count);
+                c6 = textFormmat("2455.796",count);
+                c7 = textFormmat("20804.776",count);
+                c8 = textFormmat("8984",count);
+                c9 = textFormmat("73867.381",count);
+                c10 = textFormmat("29389.767",count);
+                c11 = textFormmat("6.092",count);
+                c12 = textFormmat("46.927",count);
+                c13 = textFormmat("22.747",count);
+                c14 = textFormmat("154.801",count);
+                c15 = textFormmat("50.672",count);
+                
+
+                gridData.push({"Period":"2020/11",
+				                "year":"2020",
+				                "month":"11",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.063",count);
+                c2 = textFormmat("119033.061",count);
+                c3 = textFormmat("192902.684",count);
+                c4 = textFormmat("545878.865",count);
+                c5 = textFormmat("313755.134",count);
+                c6 = textFormmat("2440.768",count);
+                c7 = textFormmat("21283.442",count);
+                c8 = textFormmat("27606",count);
+                c9 = textFormmat("79315.351",count);
+                c10 = textFormmat("29089.645",count);
+                c11 = textFormmat("6.063",count);
+                c12 = textFormmat("48.061",count);
+                c13 = textFormmat("69.897",count);
+                c14 = textFormmat("168.583",count);
+                c15 = textFormmat("50.217",count);
+                
+
+                gridData.push({"Period":"2020/10",
+				                "year":"2020",
+				                "month":"10",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.063",count);
+                c2 = textFormmat("120180.409",count);
+                c3 = textFormmat("200850.436",count);
+                c4 = textFormmat("543068.107",count);
+                c5 = textFormmat("335262.227",count);
+                c6 = textFormmat("2440.768",count);
+                c7 = textFormmat("21735.004",count);
+                c8 = textFormmat("29449",count);
+                c9 = textFormmat("77706.496",count);
+                c10 = textFormmat("31997.848",count);
+                c11 = textFormmat("6.063",count);
+                c12 = textFormmat("49.073",count);
+                c13 = textFormmat("74.563",count);
+                c14 = textFormmat("169.894",count);
+                c15 = textFormmat("55.204",count);
+                
+
+                gridData.push({"Period":"2020/09",
+				                "year":"2020",
+				                "month":"09",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.058",count);
+                c2 = textFormmat("124734.702",count);
+                c3 = textFormmat("193248.382",count);
+                c4 = textFormmat("541008.55",count);
+                c5 = textFormmat("399998.164",count);
+                c6 = textFormmat("2439.535",count);
+                c7 = textFormmat("22568.925",count);
+                c8 = textFormmat("27251",count);
+                c9 = textFormmat("76956.942",count);
+                c10 = textFormmat("36856.396",count);
+                c11 = textFormmat("6.058",count);
+                c12 = textFormmat("50.91",count);
+                c13 = textFormmat("68.998",count);
+                c14 = textFormmat("174.426",count);
+                c15 = textFormmat("63.831",count);
+                
+
+                gridData.push({"Period":"2020/08",
+				                "year":"2020",
+				                "month":"08",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.047",count);
+                c2 = textFormmat("130062.581",count);
+                c3 = textFormmat("201014.007",count);
+                c4 = textFormmat("544259.525",count);
+                c5 = textFormmat("458650.3",count);
+                c6 = textFormmat("2435.729",count);
+                c7 = textFormmat("23567.294",count);
+                c8 = textFormmat("25320",count);
+                c9 = textFormmat("76531.502",count);
+                c10 = textFormmat("45220.395",count);
+                c11 = textFormmat("6.047",count);
+                c12 = textFormmat("53.156",count);
+                c13 = textFormmat("64.109",count);
+                c14 = textFormmat("180.881",count);
+                c15 = textFormmat("78.576",count);
+                
+
+                gridData.push({"Period":"2020/07",
+				                "year":"2020",
+				                "month":"07",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.041",count);
+                c2 = textFormmat("131106.37",count);
+                c3 = textFormmat("193382.893",count);
+                c4 = textFormmat("547909.18",count);
+                c5 = textFormmat("468761.899",count);
+                c6 = textFormmat("2432.966",count);
+                c7 = textFormmat("23664.184",count);
+                c8 = textFormmat("27394",count);
+                c9 = textFormmat("77126.424",count);
+                c10 = textFormmat("46309.581",count);
+                c11 = textFormmat("6.041",count);
+                c12 = textFormmat("53.393",count);
+                c13 = textFormmat("69.36",count);
+                c14 = textFormmat("182.422",count);
+                c15 = textFormmat("80.523",count);
+                
+
+                gridData.push({"Period":"2020/06",
+				                "year":"2020",
+				                "month":"06",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.039",count);
+                c2 = textFormmat("130235.122",count);
+                c3 = textFormmat("186281.669",count);
+                c4 = textFormmat("560593.584",count);
+                c5 = textFormmat("540410.389",count);
+                c6 = textFormmat("2432.966",count);
+                c7 = textFormmat("23779.743",count);
+                c8 = textFormmat("24778",count);
+                c9 = textFormmat("79488.499",count);
+                c10 = textFormmat("49126.836",count);
+                c11 = textFormmat("6.039",count);
+                c12 = textFormmat("53.653",count);
+                c13 = textFormmat("62.736",count);
+                c14 = textFormmat("188.297",count);
+                c15 = textFormmat("84.95",count);
+                
+
+                gridData.push({"Period":"2020/05",
+				                "year":"2020",
+				                "month":"05",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.032",count);
+                c2 = textFormmat("127982.767",count);
+                c3 = textFormmat("193045.711",count);
+                c4 = textFormmat("548511.8",count);
+                c5 = textFormmat("530136.356",count);
+                c6 = textFormmat("2431.66",count);
+                c7 = textFormmat("23039.718",count);
+                c8 = textFormmat("25625",count);
+                c9 = textFormmat("80213.204",count);
+                c10 = textFormmat("46708.18",count);
+                c11 = textFormmat("6.032",count);
+                c12 = textFormmat("51.987",count);
+                c13 = textFormmat("64.881",count);
+                c14 = textFormmat("187.295",count);
+                c15 = textFormmat("80.905",count);
+                
+
+                gridData.push({"Period":"2020/04",
+				                "year":"2020",
+				                "month":"04",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("6.023",count);
+                c2 = textFormmat("128902.441",count);
+                c3 = textFormmat("207199.911",count);
+                c4 = textFormmat("720508.095",count);
+                c5 = textFormmat("557746.97",count);
+                c6 = textFormmat("2428.082",count);
+                c7 = textFormmat("23004.262",count);
+                c8 = textFormmat("27397",count);
+                c9 = textFormmat("79123.226",count);
+                c10 = textFormmat("48602.907",count);
+                c11 = textFormmat("6.023",count);
+                c12 = textFormmat("51.902",count);
+                c13 = textFormmat("69.368",count);
+                c14 = textFormmat("186.063",count);
+                c15 = textFormmat("84.223",count);
+                
+
+                gridData.push({"Period":"2020/03",
+				                "year":"2020",
+				                "month":"03",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("5.995",count);
+                c2 = textFormmat("128268.053",count);
+                c3 = textFormmat("185593.819",count);
+                c4 = textFormmat("721991.8",count);
+                c5 = textFormmat("555815.495",count);
+                c6 = textFormmat("2417.775",count);
+                c7 = textFormmat("23089.705",count);
+                c8 = textFormmat("27818",count);
+                c9 = textFormmat("80484.079",count);
+                c10 = textFormmat("47479.793",count);
+                c11 = textFormmat("5.995",count);
+                c12 = textFormmat("52.091",count);
+                c13 = textFormmat("70.433",count);
+                c14 = textFormmat("186.716",count);
+                c15 = textFormmat("82.313",count);
+                
+
+                gridData.push({"Period":"2020/02",
+				                "year":"2020",
+				                "month":"02",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
+                c1 = textFormmat("5.96",count);
+                c2 = textFormmat("127616.944",count);
+                c3 = textFormmat("193750.834",count);
+                c4 = textFormmat("718248.922",count);
+                c5 = textFormmat("566810.994",count);
+                c6 = textFormmat("2404.684",count);
+                c7 = textFormmat("22891.782",count);
+                c8 = textFormmat("27361",count);
+                c9 = textFormmat("79859.436",count);
+                c10 = textFormmat("48859.629",count);
+                c11 = textFormmat("5.96",count);
+                c12 = textFormmat("51.623",count);
+                c13 = textFormmat("69.276",count);
+                c14 = textFormmat("187.277",count);
+                c15 = textFormmat("84.68",count);
+                
+
+                gridData.push({"Period":"2020/01",
+				                "year":"2020",
+				                "month":"01",
+                                "c1":c1,
+                                "c2":c2,
+                                "c3":c3,
+                                "c4":c4,
+                                "c5":c5,
+                                "c6":c6,
+                                "c7":c7,
+                                "c8":c8,
+                                "c9":c9,
+                                "c10":c10,
+                                "c11":c11,
+                                "c12":c12,
+                                "c13":c13,
+                                "c14":c14,
+                                "c15":c15
+                                
+                                });
+            
