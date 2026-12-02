@@ -1,0 +1,126 @@
+{
+  "mode": "daily",
+  "target_date": "2026-12-02",
+  "started_at_kst": "2026-12-02T13:27:39+09:00",
+  "finished_at_kst": "2026-12-02T13:35:57+09:00",
+  "platform": "Linux",
+  "dry_run": false,
+  "total_jobs": 14,
+  "ok_count": 13,
+  "fail_count": 1,
+  "status": "partial",
+  "jobs": [
+    {
+      "name": "smp_forecast_recent",
+      "cmd": "common.collect.smp_forecast --recent 5",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 27.85,
+      "tail": "저장: smp_forecast_202611.csv (20261101~20261130) | 저장: smp_forecast_202612.csv (20261201~20261202)"
+    },
+    {
+      "name": "kma_regional_land",
+      "cmd": "common.collect.kma_regional_fcst 202611 202612",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 86.18,
+      "tail": "진주(11H20701) 202611: 720행 | 진주(11H20701) 202612: 39행"
+    },
+    {
+      "name": "mid_fcst",
+      "cmd": "common.collect.mid_fcst",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 8.71,
+      "tail": "경상남도: 발표분 없음 | 제주도: 발표분 없음"
+    },
+    {
+      "name": "openmeteo_land",
+      "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-03",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 7.54,
+      "tail": "ecmwf_ifs025: 168시간 중 값 있음 168 | gfs_seamless: 168시간 중 값 있음 168"
+    },
+    {
+      "name": "surge_openmeteo",
+      "cmd": "surge_classifier.src.collect_extra openmeteo",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 0.92,
+      "tail": "Open-Meteo best_match: 312시간 중 기온 값 있음 312"
+    },
+    {
+      "name": "kogas_gas_tariff",
+      "cmd": "common.collect.kogas_gas_tariff",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 7.01,
+      "tail": "2027: 게시된 요금표 없음 | 새로 보인 달: 2026-12"
+    },
+    {
+      "name": "kpx_sukub",
+      "cmd": "common.collect.kpx_sukub",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 3.41,
+      "tail": "sukub5m_202612.csv: 161행, 오늘 161행 (마지막 20261202132000)"
+    },
+    {
+      "name": "kpx_jeju_sukub",
+      "cmd": "common.collect.kpx_jeju_sukub 20261118",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 28.17,
+      "tail": "202611: 6816행, 288행 미만 날 2 | 202612: 450행, 288행 미만 날 1"
+    },
+    {
+      "name": "kma_regional_jeju",
+      "cmd": "common.collect.kma_regional_fcst 202611 202612 jeju",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 8.41,
+      "tail": "서귀포(11G00401) 202611: 720행 | 서귀포(11G00401) 202612: 39행"
+    },
+    {
+      "name": "openmeteo_jeju",
+      "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-05 jeju",
+      "status": "error",
+      "returncode": -1,
+      "duration_sec": 300.1,
+      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.openmeteo_prevruns', '2026-11-27', '2026-12-05', 'jeju']' timed out after 300 seconds"
+    },
+    {
+      "name": "openmeteo_jeju_ext",
+      "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-10 jeju_ext",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 14.87,
+      "tail": "ecmwf_ifs025: 336시간 중 값 있음 336 | gfs_seamless: 336시간 중 값 있음 336"
+    },
+    {
+      "name": "holidays",
+      "cmd": "common.collect.holidays 2026 2027",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 1.96,
+      "tail": "2027년 공휴일 24건 | 저장: /home/runner/work/SMPprediction/SMPprediction/data/raw/api/holidays/holidays_2026_2027.csv (46행)"
+    },
+    {
+      "name": "epsis_fuel_cost",
+      "cmd": "common.collect.epsis_fuel_cost 202301",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 1.66,
+      "tail": "저장: fuc_202301_202612.txt, 48개월"
+    },
+    {
+      "name": "epsis_capacity",
+      "cmd": "common.collect.epsis_capacity",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 1.56,
+      "tail": "저장: gcp_202612.txt, 297개월"
+    }
+  ]
+}
