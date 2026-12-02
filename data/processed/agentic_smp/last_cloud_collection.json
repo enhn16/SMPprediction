@@ -1,53 +1,53 @@
 {
   "mode": "daily",
   "target_date": "2026-12-02",
-  "started_at_kst": "2026-12-02T13:27:39+09:00",
-  "finished_at_kst": "2026-12-02T13:35:57+09:00",
+  "started_at_kst": "2026-12-02T15:10:34+09:00",
+  "finished_at_kst": "2026-12-02T15:36:53+09:00",
   "platform": "Linux",
   "dry_run": false,
   "total_jobs": 14,
-  "ok_count": 13,
-  "fail_count": 1,
+  "ok_count": 7,
+  "fail_count": 7,
   "status": "partial",
   "jobs": [
     {
       "name": "smp_forecast_recent",
       "cmd": "common.collect.smp_forecast --recent 5",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 27.85,
-      "tail": "저장: smp_forecast_202611.csv (20261101~20261130) | 저장: smp_forecast_202612.csv (20261201~20261202)"
+      "status": "failed",
+      "returncode": 1,
+      "duration_sec": 193.08,
+      "tail": "    raise ApiError(f\"호출 실패 ({url}, {params}): {last_err}\") | common.api.ApiError: 호출 실패 (https://apis.data.go.kr/B552115/SmpWithForecastDemand/getSmpWithForecastDemand, {'dataType': 'json', 'date': '20261127', 'pageNo': 1, 'numOfRows': 100}): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552115/SmpWithForecastDemand/getSmpWithForecastDemand?serviceKey=500d"
     },
     {
       "name": "kma_regional_land",
       "cmd": "common.collect.kma_regional_fcst 202611 202612",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 86.18,
-      "tail": "진주(11H20701) 202611: 720행 | 진주(11H20701) 202612: 39행"
+      "status": "error",
+      "returncode": -1,
+      "duration_sec": 300.11,
+      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.kma_regional_fcst', '202611', '202612']' timed out after 300 seconds"
     },
     {
       "name": "mid_fcst",
       "cmd": "common.collect.mid_fcst",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 8.71,
-      "tail": "경상남도: 발표분 없음 | 제주도: 발표분 없음"
+      "status": "failed",
+      "returncode": 1,
+      "duration_sec": 193.95,
+      "tail": "    raise ApiError(f\"호출 실패 ({url}, {params}): {last_err}\") | common.api.ApiError: 호출 실패 (https://apis.data.go.kr/1360000/MidFcstInfoService/getMidLandFcst, {'dataType': 'JSON', 'pageNo': 1, 'numOfRows': 10, 'regId': '11B00000', 'tmFc': '202612020600'}): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/MidFcstInfoService/getMidLandFcst?serviceKey=500d2c"
     },
     {
       "name": "openmeteo_land",
       "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-03",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 7.54,
-      "tail": "ecmwf_ifs025: 168시간 중 값 있음 168 | gfs_seamless: 168시간 중 값 있음 168"
+      "duration_sec": 0.13,
+      "tail": ""
     },
     {
       "name": "surge_openmeteo",
       "cmd": "surge_classifier.src.collect_extra openmeteo",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 0.92,
+      "duration_sec": 4.99,
       "tail": "Open-Meteo best_match: 312시간 중 기온 값 있음 312"
     },
     {
@@ -55,63 +55,63 @@
       "cmd": "common.collect.kogas_gas_tariff",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 7.01,
-      "tail": "2027: 게시된 요금표 없음 | 새로 보인 달: 2026-12"
+      "duration_sec": 6.53,
+      "tail": "2026: 변경 없음 (12개월) | 2027: 게시된 요금표 없음"
     },
     {
       "name": "kpx_sukub",
       "cmd": "common.collect.kpx_sukub",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 3.41,
-      "tail": "sukub5m_202612.csv: 161행, 오늘 161행 (마지막 20261202132000)"
+      "status": "failed",
+      "returncode": 1,
+      "duration_sec": 193.37,
+      "tail": "    raise ApiError(f\"호출 실패 ({url}, {params}): {last_err}\") | common.api.ApiError: 호출 실패 (https://apis.data.go.kr/B552115/Sukub5mToday/getSukub5mToday, {'dataType': 'json', 'pageNo': 1, 'numOfRows': 300}): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552115/Sukub5mToday/getSukub5mToday?serviceKey=500d2c7d390efd39c9d62999c6b62d3d443b3ae27d0155b81c15170fa1c2"
     },
     {
       "name": "kpx_jeju_sukub",
       "cmd": "common.collect.kpx_jeju_sukub 20261118",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 28.17,
-      "tail": "202611: 6816행, 288행 미만 날 2 | 202612: 450행, 288행 미만 날 1"
+      "status": "failed",
+      "returncode": 1,
+      "duration_sec": 193.04,
+      "tail": "    raise ApiError(f\"호출 실패 ({url}, {params}): {last_err}\") | common.api.ApiError: 호출 실패 (https://apis.data.go.kr/B552115/JejuSukub5mToday/getJejuSukub5mToday, {'baseDate': '20261129', 'dataType': 'json', 'pageNo': 1, 'numOfRows': 300}): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552115/JejuSukub5mToday/getJejuSukub5mToday?serviceKey=500d2c7d390efd39c9d6"
     },
     {
       "name": "kma_regional_jeju",
       "cmd": "common.collect.kma_regional_fcst 202611 202612 jeju",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 8.41,
-      "tail": "서귀포(11G00401) 202611: 720행 | 서귀포(11G00401) 202612: 39행"
+      "status": "error",
+      "returncode": -1,
+      "duration_sec": 300.11,
+      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.kma_regional_fcst', '202611', '202612', 'jeju']' timed out after 300 seconds"
     },
     {
       "name": "openmeteo_jeju",
       "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-05 jeju",
-      "status": "error",
-      "returncode": -1,
-      "duration_sec": 300.1,
-      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.openmeteo_prevruns', '2026-11-27', '2026-12-05', 'jeju']' timed out after 300 seconds"
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 9.93,
+      "tail": "ecmwf_ifs025: 216시간 중 값 있음 216 | gfs_seamless: 216시간 중 값 있음 216"
     },
     {
       "name": "openmeteo_jeju_ext",
       "cmd": "common.collect.openmeteo_prevruns 2026-11-27 2026-12-10 jeju_ext",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 14.87,
-      "tail": "ecmwf_ifs025: 336시간 중 값 있음 336 | gfs_seamless: 336시간 중 값 있음 336"
+      "duration_sec": 0.13,
+      "tail": ""
     },
     {
       "name": "holidays",
       "cmd": "common.collect.holidays 2026 2027",
-      "status": "ok",
-      "returncode": 0,
-      "duration_sec": 1.96,
-      "tail": "2027년 공휴일 24건 | 저장: /home/runner/work/SMPprediction/SMPprediction/data/raw/api/holidays/holidays_2026_2027.csv (46행)"
+      "status": "error",
+      "returncode": -1,
+      "duration_sec": 180.11,
+      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.holidays', '2026', '2027']' timed out after 180 seconds"
     },
     {
       "name": "epsis_fuel_cost",
       "cmd": "common.collect.epsis_fuel_cost 202301",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 1.66,
+      "duration_sec": 1.68,
       "tail": "저장: fuc_202301_202612.txt, 48개월"
     },
     {
@@ -119,7 +119,7 @@
       "cmd": "common.collect.epsis_capacity",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 1.56,
+      "duration_sec": 1.57,
       "tail": "저장: gcp_202612.txt, 297개월"
     }
   ]
