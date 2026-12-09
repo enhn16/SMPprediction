@@ -2,8 +2,8 @@
   "mode": "actuals",
   "target_date": "2026-12-09",
   "from_date": null,
-  "started_at_kst": "2026-12-09T08:38:25+09:00",
-  "finished_at_kst": "2026-12-09T08:38:58+09:00",
+  "started_at_kst": "2026-12-09T10:00:49+09:00",
+  "finished_at_kst": "2026-12-09T10:02:22+09:00",
   "platform": "Linux",
   "dry_run": false,
   "total_jobs": 3,
@@ -16,7 +16,7 @@
       "cmd": "common.collect.smp_forecast --recent 6",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 26.75,
+      "duration_sec": 23.79,
       "tail": "20261210: 0행 | 저장: smp_forecast_202612.csv (20261201~20261209)"
     },
     {
@@ -24,16 +24,16 @@
       "cmd": "common.collect.kpx_sukub",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 2.23,
-      "tail": "sukub5m_202612.csv: 1182행, 오늘 103행 (마지막 20261209083000)"
+      "duration_sec": 63.92,
+      "tail": "sukub5m_202612.csv: 1199행, 오늘 120행 (마지막 20261209095500)"
     },
     {
       "name": "kpx_pv_region",
       "cmd": "common.collect.kpx_pv_region",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 4.41,
-      "tail": "새 자료 (1쪽): 20261020 ~ 20261020 432행"
+      "duration_sec": 4.57,
+      "tail": "새 자료 없음 (마지막 20261020)"
     }
   ]
 }
