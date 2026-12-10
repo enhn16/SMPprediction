@@ -1,39 +1,111 @@
 {
-  "mode": "actuals",
-  "target_date": "2026-12-10",
+  "mode": "daily",
+  "target_date": "2026-12-11",
   "from_date": null,
-  "started_at_kst": "2026-12-10T14:19:07+09:00",
-  "finished_at_kst": "2026-12-10T14:19:38+09:00",
+  "started_at_kst": "2026-12-11T07:30:48+09:00",
+  "finished_at_kst": "2026-12-11T07:40:03+09:00",
   "platform": "Linux",
   "dry_run": false,
-  "total_jobs": 3,
-  "ok_count": 3,
-  "fail_count": 0,
-  "status": "ok",
+  "total_jobs": 12,
+  "ok_count": 11,
+  "fail_count": 1,
+  "status": "partial",
   "jobs": [
     {
-      "name": "smp_forecast_actuals",
+      "name": "smp_forecast_recent",
       "cmd": "common.collect.smp_forecast --recent 6",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 23.74,
-      "tail": "20261211: 0행 | 저장: smp_forecast_202612.csv (20261201~20261210)"
+      "duration_sec": 20.83,
+      "tail": "20261212: 0행 | 저장: smp_forecast_202612.csv (20261201~20261211)"
+    },
+    {
+      "name": "kma_regional_land",
+      "cmd": "common.collect.kma_regional_fcst 202611 202612",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 174.16,
+      "tail": "대구(11H10701) 202612: 248행 | 진주(11H20701) 202612: 248행"
+    },
+    {
+      "name": "mid_fcst",
+      "cmd": "common.collect.mid_fcst",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 6.37,
+      "tail": "경상남도: 발표분 없음 | 제주도: 발표분 없음"
+    },
+    {
+      "name": "openmeteo_land",
+      "cmd": "common.collect.openmeteo_prevruns 2026-12-06 2026-12-12",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 7.85,
+      "tail": "ecmwf_ifs025: 168시간 중 값 있음 168 | gfs_seamless: 168시간 중 값 있음 168"
+    },
+    {
+      "name": "surge_openmeteo",
+      "cmd": "surge_classifier.src.collect_extra openmeteo",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 1.23,
+      "tail": "Open-Meteo best_match: 312시간 중 기온 값 있음 312"
+    },
+    {
+      "name": "kogas_gas_tariff",
+      "cmd": "common.collect.kogas_gas_tariff",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 5.53,
+      "tail": "2026: 변경 없음 (12개월) | 2027: 게시된 요금표 없음"
     },
     {
       "name": "kpx_sukub",
       "cmd": "common.collect.kpx_sukub",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 2.88,
-      "tail": "sukub5m_202612.csv: 1370행, 오늘 171행 (마지막 20261210141000)"
+      "duration_sec": 0.88,
+      "tail": "sukub5m_202612.csv: 1459행, 오늘 89행 (마지막 20261211072000)"
     },
     {
-      "name": "kpx_pv_region",
-      "cmd": "common.collect.kpx_pv_region",
+      "name": "kpx_jeju_sukub",
+      "cmd": "common.collect.kpx_jeju_sukub 20261127",
       "status": "ok",
       "returncode": 0,
-      "duration_sec": 5.03,
-      "tail": "새 자료 없음 (마지막 20261021)"
+      "duration_sec": 24.12,
+      "tail": "202611: 8255행, 288행 미만 날 3 | 202612: 2968행, 288행 미만 날 2"
+    },
+    {
+      "name": "kma_regional_jeju",
+      "cmd": "common.collect.kma_regional_fcst 202611 202612 jeju",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 3.5,
+      "tail": "제주(11G00201) 202612: 248행 | 서귀포(11G00401) 202612: 248행"
+    },
+    {
+      "name": "openmeteo_jeju",
+      "cmd": "common.collect.openmeteo_prevruns 2026-12-06 2026-12-14 jeju",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 7.93,
+      "tail": "ecmwf_ifs025: 216시간 중 값 있음 216 | gfs_seamless: 216시간 중 값 있음 216"
+    },
+    {
+      "name": "openmeteo_jeju_ext",
+      "cmd": "common.collect.openmeteo_prevruns 2026-12-06 2026-12-19 jeju_ext",
+      "status": "error",
+      "returncode": -1,
+      "duration_sec": 300.07,
+      "tail": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-W', 'ignore', '-m', 'common.collect.openmeteo_prevruns', '2026-12-06', '2026-12-19', 'jeju_ext']' timed out after 300 seconds"
+    },
+    {
+      "name": "holidays",
+      "cmd": "common.collect.holidays 2026 2027",
+      "status": "ok",
+      "returncode": 0,
+      "duration_sec": 1.92,
+      "tail": "2027년 공휴일 24건 | 저장: /home/runner/work/SMPprediction/SMPprediction/data/raw/api/holidays/holidays_2026_2027.csv (46행)"
     }
   ]
 }
